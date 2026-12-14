@@ -11,12 +11,12 @@ An open-source **Model Context Protocol (MCP)** integration and CLI utility buil
 - **OpenAI-Compatible:** Built to work seamlessly with OpenAI coding models and agentic workflows.
 
 ## Prerequisites
-- Python 3.11+ (or Node.js 20+, adjust to your stack)
+- Python 3.11+ 
 - An MCP-compatible CLI coding agent
 
 ## Installation
 
 ```bash
-git clone [https://github.com/](https://github.com/)<username-github-anda>/mcp-cli-bridge.git
+git clone https://github.com/notnayr/mcp-cli-bridge.git
 cd mcp-cli-bridge
-pip install -r requirements.txt
+pip install -r requirements.txt  
